@@ -12,6 +12,16 @@ export default function Document() {
           name="description"
           content="Real-time vision assistant that captions what your camera sees"
         />
+        <meta property="og:title" content="Vision Assistant" />
+        <meta property="og:description" content="Real-time vision assistant that captions what your camera sees" />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://sesame-vision-demo.brennerspear.com/og.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Vision Assistant" />
+        <meta name="twitter:description" content="Real-time vision assistant that captions what your camera sees" />
+        <meta name="twitter:image" content="https://sesame-vision-demo.brennerspear.com/og.png" />
         <meta name="format-detection" content="telephone=no" />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="theme-color" content="#4f46e5" />
